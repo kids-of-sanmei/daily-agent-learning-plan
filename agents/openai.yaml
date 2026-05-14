@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structured Learning Roadmap"
+  short_description: "Create a roadmap, track learning state, and generate complete task directories."
+  default_prompt: "Create or continue the learning roadmap, update study state, and generate the next complete task directory."
